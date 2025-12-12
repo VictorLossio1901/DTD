@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE cataleg_musica SYSTEM "5.dtd">
+
+<cataleg_musica>
+
+    <llista_artistes>
+        <artista id="a1">
+            <nom>Skillet</nom>
+            <pais>USA</pais>
+            <genere>Heavy Metal</genere>
+        </artista>
+
+        <artista id="a2">
+            <nom>Maroon 5</nom>
+            <pais>USA</pais>
+            <genere>Pop Rock</genere>
+        </artista>
+
+        <artista id="a3">
+            <nom>NEFFEX</nom>
+            <pais>USA</pais>
+            <genere>Rap</genere>
+        </artista>
+    </llista_artistes>
+
+    <llista_albumes>
+
+        <album id="al1">
+            <titol>Awake</titol>
+            <any>2009</any>
+            <artistes>
+                <artista_ref ref="a1"/>
+            </artistes>
+        </album>
+
+        <album id="al2">
+            <titol>Hands all over</titol>
+            <any>2010</any>
+            <artistes>
+                <artista_ref ref="a2"/>
+            </artistes>
+        </album>
+
+        <album id="al3">
+            <titol>Desesperate</titol>
+            <any>2023</any>
+            <artistes>
+                <artista_ref ref="a3"/>
+            </artistes>
+        </album>
+
+    </llista_albumes>
+
+    <llista_recomanacions_albumes>
+        <recomanacio ref="al1"/>
+        <recomanacio ref="al2"/>
+        <recomanacio ref="al3"/>
+    </llista_recomanacions_albumes>
+
+</cataleg_musica>

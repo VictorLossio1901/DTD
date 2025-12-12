@@ -1,0 +1,6 @@
+<!ELEMENT libro (titulo, autor, anio)>
+<!ELEMENT titulo (#PCDATA)>
+<!ELEMENT autor (#PCDATA)>
+<!ELEMENT saga (#PCDATA)>
+<!ELEMENT part (#PCDATA)>
+<!ELEMENT anio (#PCDATA)>
